@@ -46,7 +46,7 @@ I'm passionate about building software products and conducting research in Artif
 <h3 align="center">🔬 Research Profiles</h3>
 
 <p align="center">
-  <a href="YOUR_GOOGLE_SCHOLAR_URL" target="_blank">
+  <a href="https://scholar.google.com/citations?user=PHwVIOsAAAAJ&hl=en" target="_blank">
     <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
   </a>
   <a href="YOUR_ORCID_URL" target="_blank">
