@@ -1,89 +1,186 @@
+
 <h1 align="center">Hi 👋, I'm Takia Farhin</h1>
-<h3 align="center">A passionate Software Engineering Student</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=takia03&label=Profile%20views&color=0e75b6&style=flat" alt="takia03" /> </p>
+<h3 align="center">Software Engineer | NLP & LLM Researcher | AI Enthusiast</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=takia03" alt="takia03" /></a> </p>
-
-- 📫 How to reach me **takiafarhin@iut-dhaka.edu**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/takia-farhin-70aa4b256/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/takia-farhin-70aa4b256/" height="30" width="40" /></a>
-<a href="https://www.kaggle.com/takiafarhin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/takiafarhin" height="30" width="40" /></a>
-<a href="https://www.facebook.com/profile.php?id=100076146143903" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/profile.php?id=100076146143903" height="30" width="40" /></a>
-<a href="https://www.instagram.com/farhinlabiba/?hl=en" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/farhinlabiba/?hl=en" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=750&lines=Building+Software+Solutions;Exploring+Large+Language+Models;Researching+NLP+%26+AI;Turning+Ideas+Into+Reality" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.blender.org/" target="_blank" rel="noreferrer">
-    <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Takia03&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Takia03?label=FOLLOWERS&style=for-the-badge&color=blue" alt="GitHub Followers" />
+</p>
+
+---
+
+## 💜 About Me
+
+I'm a Software Engineering graduate from **Islamic University of Technology (IUT), Bangladesh**, currently working as a **Junior Software Engineer at Addie Soft**.
+
+I'm passionate about building software products and conducting research in Artificial Intelligence, particularly Natural Language Processing and Large Language Models.
+
+- 💼 Junior Software Engineer at Addie Soft
+- 🎓 B.Sc. in Software Engineering — IUT
+- 🔬 Research interests: NLP, LLM Evaluation, Political Alignment & AI Interpretability
+- 🏆 Co-author of an AACL-IJCNLP 2026 Best Paper
+- 🌱 Exploring TypeScript, backend engineering and AI research
+- 💡 Interested in the intersection of software engineering and intelligent systems
+
+---
+
+## 🏆 Research & Publications
+
+### 1. LLM-Ideoplasticity: Measuring Ideological Plasticity in the Political Behavior of LLMs as a Context-Conditioned Distribution
+
+<p>
+  <a href="https://aclanthology.org/2026.aacl-long.145/">
+    <img src="https://img.shields.io/badge/AACL--IJCNLP-2026-blueviolet?style=for-the-badge" alt="AACL 2026" />
   </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/>
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://github.com/laravel/art" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/stacked/1-white.png" alt="laravel" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/>
-  </a>
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/>
-  </a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
+  <a href="https://aclanthology.org/2026.aacl-long.145/">
+    <img src="https://img.shields.io/badge/Award-Best%20Paper-gold?style=for-the-badge" alt="Best Paper" />
   </a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=takia03&show_icons=true&locale=en&layout=compact" alt="takia03" /></p>
+Research on measuring how contextual information influences ideological behavior in Large Language Models.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=takia03&show_icons=true&locale=en" alt="takia03" /></p>
+- 📄 [Read Publication](https://aclanthology.org/2026.aacl-long.145/)
+- 💻 [View Implementation](https://github.com/Takia03/LLM-Ideoplasticity)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=takia03&" alt="takia03" /></p>
+### 2. Political Alignment in Large Language Models: A Multidimensional Audit of Psychometric Identity and Behavioral Bias
+
+- 📄 [Read on arXiv](https://arxiv.org/abs/2601.06194)
+- 💻 [View Implementation](https://github.com/Takia03/PolAlignLLM)
+
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/Takia03/LLM-Ideoplasticity">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Takia03&repo=LLM-Ideoplasticity&theme=tokyonight&hide_border=true" alt="LLM-Ideoplasticity" />
+  </a>
+  <a href="https://github.com/Takia03/PolAlignLLM">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Takia03&repo=PolAlignLLM&theme=tokyonight&hide_border=true" alt="PolAlignLLM" />
+  </a>
+  <a href="https://github.com/Takia03/DesignProject">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Takia03&repo=DesignProject&theme=tokyonight&hide_border=true" alt="MathXplorer" />
+  </a>
+  <a href="https://github.com/Takia03/students-management-system">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Takia03&repo=students-management-system&theme=tokyonight&hide_border=true" alt="Student Management System" />
+  </a>
+</p>
+
+### 🧮 MathXplorer
+An AI-powered mathematics contest platform featuring contest management, dashboards, answer submission, and chatbot integration.
+
+**Technologies:** Django, React, Python, MySQL.
+
+### 🎓 Student Management System
+A full-stack application for managing student records, with authentication, user management and data import functionality.
+
+**Technologies:** Next.js, React, NestJS, PostgreSQL.
+
+---
+
+## 💼 Professional Experience
+
+| Position | Organization | Duration |
+|:---|:---|:---|
+| Junior Software Engineer | Addie Soft | Nov 2026 – Present |
+| Junior Frontend Developer | Agency Handy | Jan 2025 – May 2026 |
+
+---
+
+## 🛠️ Languages & Technologies
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+</p>
+
+### 🎨 Frontend & Backend
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+</p>
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+
+### ⚙️ Tools & Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Takia03&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Takia03&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+</p>
+
+---
+
+
+
+## 🏅 GitHub Trophies
+
+<p align="center">
+  <img src="https://gitshine.com/trophy?username=Takia03&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies" />
+</p>
+
+---
+
+
+---
+
+## 🎓 Education
+
+**B.Sc. in Software Engineering**
+
+Islamic University of Technology (IUT), Bangladesh
+
+CGPA: **3.50 / 4.00** | 2026
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/takia-farhin-70aa4b256/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Takia03">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.kaggle.com/takiafarhin">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  </a>
+</p>
+
+<p align="center">
+  📧 <a href="mailto:takiafarhin1@gmail.com">takiafarhin1@gmail.com</a>
+</p>
+
+<p align="center">
+  <i>Building, researching, and learning — one commit at a time. 💜</i>
+</p>
