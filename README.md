@@ -49,7 +49,7 @@ I'm passionate about building software products and conducting research in Artif
   <a href="https://scholar.google.com/citations?user=PHwVIOsAAAAJ&hl=en" target="_blank">
     <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
   </a>
-  <a href="YOUR_ORCID_URL" target="_blank">
+  <a href="https://orcid.org/0009-0006-7006-3930" target="_blank">
     <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/>
   </a>
 </p>
