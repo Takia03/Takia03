@@ -29,6 +29,33 @@ I'm passionate about building software products and conducting research in Artif
 
 ---
 
+<h3 align="center">🌐 Find Me Around the Web</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/takia-farhin-70aa4b256/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.kaggle.com/takiafarhin" target="_blank">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+  </a>
+  <a href="mailto:takiafarhin1@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+<h3 align="center">🔬 Research Profiles</h3>
+
+<p align="center">
+  <a href="YOUR_GOOGLE_SCHOLAR_URL" target="_blank">
+    <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
+  </a>
+  <a href="YOUR_ORCID_URL" target="_blank">
+    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/>
+  </a>
+</p>
+
+---
+
 ## 🏆 Research & Publications
 
 ### 1. LLM-Ideoplasticity: Measuring Ideological Plasticity in the Political Behavior of LLMs as a Context-Conditioned Distribution
